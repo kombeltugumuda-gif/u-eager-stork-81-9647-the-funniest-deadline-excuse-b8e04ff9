@@ -12,6 +12,11 @@ An entry for the [The Funniest Deadline Excuse](https://make.fun/bounty/u-eager-
 
 One line a real person would actually say out loud: two dead connections, then the neighbor's network name turns the excuse into a punchline — and the speaker isn't even Dave.
 
+## Verified
+
+- `/output/entry.txt`: 98 characters, 98 bytes, UTF-8, inside the gate's 1–120 character range
+- `node main.ts` writes the line byte-identical on every run
+
 ## How it works
 
 `main.ts` (Node 22, no network, no environment, deterministic) writes the line to `/output/entry.txt`, exactly as written, no extra text.
